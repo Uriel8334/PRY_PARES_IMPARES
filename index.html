@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        PARES E IMPARES
+    </title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-dark text-white">
+    <header>
+        <div class="container text-center border border-top-0 border-end-0 border-start-0">
+            <h1 class="mt-3 mb-3"> MOSTRAR PARES E IMPARES</h1>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="form-floating mt-3">
+                <input type="number" class="form-control" name="formId1" id="txt_numero_1" placeholder="" autofocus
+                    min="0" max="1000" />
+                <label for="txt_numero_1">INGRESE UN NÚMERO</label>
+            </div>
+            <br>
+            <div class="d-grid gap-2">
+                <button type="button" id="btn_mostrar_tabla" class="btn btn-primary mt-3">
+                    MOSTRAR TABLA
+                </button>
+            </div>
+            <div class="container mt-3">
+                <div class="row border rounded-3 p-3">
+                    <div class="col-6 text-start text-center ">
+                        <h4>PARES</h4>
+                        <hr>
+                        <p id="col_pares"></p>
+                    </div>
+                    <div class="col-6 text-end text-center">
+                        <h4>IMPARES</h4>
+                        <hr>
+                        <p id="col_impares"></p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="d-grid gap-2 mt-3">
+                    <button type="button" id="btn_limpiar" class="btn btn-danger">
+                        LIMPIAR
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <hr>
+        <div class="container text-center">
+            <p class="m-3">&copy; 2025 - Todos los derechos reservados <br> Desarrollado por Uriel Andrade</p>
+        </div>
+    </footer>
+
+    <script src="./js/tabla.js"></script>
+</body>
+
+</html>
